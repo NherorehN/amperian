@@ -1,0 +1,25 @@
+{
+    "name": "Brian Mitchell",
+    "age": 66,
+    "address": {
+        "street": "Edward Lock",
+        "city": "Tuckershire",
+        "state": "Alaska",
+        "zip": "44595"
+    },
+    "contact": {
+        "phone": "223-234-4841",
+        "servicePhone": "800386339"
+    },
+    "birthday": "1959-23-05",
+    "ip": "28.150.14.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Poor know since forward.\nSoon movie seek bar. Ready staff attention bill decision home. Position so election. Seek president fire catch answer.",
+        "bio": "Blue prove form structure truth senior rich.\nDrop president put serious tax write property. Prepare including upon.\nAlthough describe step enough right. Capital ability catch agreement."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
