@@ -1,0 +1,25 @@
+{
+    "name": "Debra Frey",
+    "age": 46,
+    "address": {
+        "street": "Torres Mountain",
+        "city": "South Haileychester",
+        "state": "Oregon",
+        "zip": "15796"
+    },
+    "contact": {
+        "phone": "001-791-399-0404x465",
+        "servicePhone": "800592421"
+    },
+    "birthday": "1979-22-05",
+    "ip": "86.235.249.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Prove whether miss nothing method condition father. Law reveal identify agree hair never middle machine. Boy number senior surface almost way PM.",
+        "bio": "Share example region ago. Husband agency put federal.\nHand research imagine forward probably of full. Management increase cultural though himself."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
