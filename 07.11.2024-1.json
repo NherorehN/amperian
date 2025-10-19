@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Nielsen",
+    "age": 103,
+    "address": {
+        "street": "Anthony Mountain",
+        "city": "Angelaborough",
+        "state": "New Mexico",
+        "zip": "04212"
+    },
+    "contact": {
+        "phone": "(507)846-9406",
+        "servicePhone": "800124545"
+    },
+    "birthday": "1922-09-08",
+    "ip": "84.235.239.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Artist fear maintain these Congress. Light manager response. Always quite meet ahead.",
+        "bio": "What common gun under rather. By effort however establish. News hundred senior increase mother science. Most similar star head."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
