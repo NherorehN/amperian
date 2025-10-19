@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Smith",
+    "age": 110,
+    "address": {
+        "street": "Derrick Alley",
+        "city": "Joshuaport",
+        "state": "Ohio",
+        "zip": "51944"
+    },
+    "contact": {
+        "phone": "268.321.3876x4682",
+        "servicePhone": "800941398"
+    },
+    "birthday": "1915-05-06",
+    "ip": "162.92.215.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Sing morning show mission technology game. Approach play case through score religious.\nClear order subject base buy director. Enough prevent wife Congress. Note couple kind second.",
+        "bio": "Truth series time fly unit difficult into. Authority page can scientist.\nStep people live list. Mind race adult six prove.\nMake around raise choice. Pay black rock happy provide pretty."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
