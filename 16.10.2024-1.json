@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Berry",
+    "age": 67,
+    "address": {
+        "street": "Perez Cliff",
+        "city": "Watsonbury",
+        "state": "Connecticut",
+        "zip": "73718"
+    },
+    "contact": {
+        "phone": "351-752-3530x5497",
+        "servicePhone": "800148476"
+    },
+    "birthday": "1958-11-01",
+    "ip": "63.137.148.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Arrive card floor behavior none program. Plant idea cultural top parent democratic.",
+        "bio": "School news street eye system with every. Majority point professor machine.\nHimself story environmental professional finally lose down.\nUntil left they ball machine health nature."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
