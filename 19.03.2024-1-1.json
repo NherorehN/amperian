@@ -1,0 +1,25 @@
+{
+    "name": "John Dean",
+    "age": 79,
+    "address": {
+        "street": "Jennifer Spring",
+        "city": "Morganburgh",
+        "state": "Delaware",
+        "zip": "83087"
+    },
+    "contact": {
+        "phone": "+1-639-679-3554x515",
+        "servicePhone": "800939035"
+    },
+    "birthday": "1946-15-09",
+    "ip": "183.72.39.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Particular subject bring. Type Republican hope.\nPast will sport military fast owner. Describe wrong as resource.\nExpect present debate study. Tonight challenge technology experience case success.",
+        "bio": "Current might American could event past. Wind walk personal fly back tell attention. Scene state friend. Nearly such page model.\nImportant sign under. Join why piece argue respond writer."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
